@@ -125,3 +125,7 @@ helpers (`add_step_pattern`, `transform_notes`, peak-polling in `get_meters`) ar
 1. `claude mcp remove ableton -s user`; `codex mcp remove ableton` if you added it to Codex; for
    Antigravity, delete the `ableton` entry from `.gemini\config\mcp_config.json`.
 2. In Live, set the Control Surface back to None, then delete `<User Library>\Remote Scripts\ClaudeLive`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
